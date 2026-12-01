@@ -101,13 +101,10 @@
     <distributionManagement>
         <downloadUrl>https://maven.terrestris.de</downloadUrl>
         <repository>
-            <id>maven.terrestris.de</id>
-            <url>https://maven.terrestris.de/releases</url>
+            <id>reposilite-repository-public-releases</id>
+            <name>terrestris Maven repository</name>
+            <url>https://maven.terrestris.de/public-releases</url>
         </repository>
-        <snapshotRepository>
-            <id>maven.terrestris.de-snapshots</id>
-            <url>https://maven.terrestris.de/snapshots</url>
-        </snapshotRepository>
     </distributionManagement>
 
     <build>
