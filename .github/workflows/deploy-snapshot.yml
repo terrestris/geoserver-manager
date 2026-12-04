@@ -16,7 +16,7 @@ jobs:
           distribution: temurin
           java-version: '8'
           cache: maven
-          server-id: maven.terrestris.de-snapshots
+          server-id: reposilite-repository-public-snapshots
           server-username: REPOSILITE_USER
           server-password: REPOSILITE_TOKEN
       - name: Deploy
