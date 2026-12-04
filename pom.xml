@@ -102,9 +102,14 @@
         <downloadUrl>https://maven.terrestris.de</downloadUrl>
         <repository>
             <id>reposilite-repository-public-releases</id>
-            <name>terrestris Maven repository</name>
+            <name>terrestris Maven repository (releases)</name>
             <url>https://maven.terrestris.de/public-releases</url>
         </repository>
+        <snapshotRepository>
+            <id>reposilite-repository-public-snapshots</id>
+            <name>terrestris Maven repository (snapshots)</name>
+            <url>https://maven.terrestris.de/public-snapshots</url>
+        </snapshotRepository>
     </distributionManagement>
 
     <build>
